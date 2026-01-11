@@ -14,4 +14,4 @@ It's obtainable by breaking lumir leaves.
 <br><img width="256" height="149" alt="tomate seed" src="https://github.com/user-attachments/assets/709805cc-44cf-4761-9a55-6fc3e533c171" />
 <br>This is a tomato seed, when planted like usual crops, the tomatoes can grows.
 <br><img width="256" height="149" alt="bio powder" src="https://github.com/user-attachments/assets/84bf3540-7775-4651-ac6d-ca51049e3591" />
-<br>This is a bio powder made by burning seeds pouch in the furnace.
+<br>This is a bio powder made by burning seeds pouch in the furnace. When right click it can bone meal.
